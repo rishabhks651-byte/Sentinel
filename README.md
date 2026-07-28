@@ -1,4 +1,4 @@
-# 🛡️ Sentinel
+# 🛡️ Sentinel-AI
 
 > **Production-grade AI-powered cybersecurity platform for intelligent threat analysis, investigation, and security operations.**
 
