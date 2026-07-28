@@ -125,9 +125,9 @@ tests/
 ## Installation
 
 ```bash
-git clone https://github.com/rishabhks651-byte/Sentinel.git
+git clone https://github.com/rishabhks651-byte/Sentinel-AI.git
 
-cd Sentinel
+cd Sentinel-AI
 ```
 
 Backend
