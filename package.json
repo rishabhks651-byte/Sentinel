@@ -1,0 +1,20 @@
+{
+  "name": "sentinel",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AI-powered personal cybersecurity platform",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && uvicorn app.main:app --reload --port 8000",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "test": "cd backend && python -m pytest",
+    "test:frontend": "cd frontend && npm test",
+    "lint": "cd backend && ruff check . && cd ../frontend && npm run lint",
+    "db:migrate": "cd backend && alembic upgrade head",
+    "db:revision": "cd backend && alembic revision --autogenerate -m"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
